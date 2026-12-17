@@ -1,6 +1,6 @@
 　‎   　　‎   　　‎   　
 
- ‎   　　‎   　　‎   　my moon, my man 
-　‎   　　‎   　so changeable and,
- 　‎   　　‎   　　‎   　such a lovable lamb
-  　‎   　　‎   　for me ♡
+ ‎   　　‎   　　‎   　my moon, my man 　‎   　　‎   　
+　‎   　　‎   　‎   　　so changeable and,　‎   　　‎　‎   　　‎   　　‎   　
+ 　‎   　　‎   　　‎   　such a lovable lamb　‎   　　‎   　
+  　‎   　　‎   　　‎   　　‎   　　‎   　for me ♡　‎   　　‎   　
