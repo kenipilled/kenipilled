@@ -10,7 +10,7 @@ sixteen　‎   　hy/she/ask　‎   　queerhet gnc boygirl　‎   　the emb
 <br>
 </br>
 <div  align="justify">
-most likely offtab w2i　‎   　c+h enc　‎   　touch ok　‎   　banter + teasing ok　‎   　i love talking!!!!!
+most likely offtab w2i　‎   　c+h enc　‎   　touch ok　‎   　banter + teasing ok　‎   　i love talking!!!!!　‎   　no dni idgaf
 </div>
 <br>
 </br>
