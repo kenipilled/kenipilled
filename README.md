@@ -1,11 +1,11 @@
 <img src="https://files.catbox.moe/nbt1t4.png">
 <div  align="justify">
-Ambrie ノ Keni ノ TDL　‎   　taken, please don't flirt with me　‎   　SX387 1E3V TeNi
+Ambrie ノ Keni ノ TDL　‎   　SX387 1E3V TeNi
 </div>
 <br>
 </br>
 <div  align="justify">
-sixteen　‎   　hy/she/ask　‎   　queerhet gnc boygirl　‎   　the embodiment of the sun 
+sixteen　‎   　hy/she/ask　‎   　gnc boygirl　‎   　the embodiment of the sun 
 </div>
 <br>
 </br>
